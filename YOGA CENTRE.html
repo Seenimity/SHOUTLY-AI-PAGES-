@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Yoga Centre Social Media Automation | ShoutlyAI</title>
+
+  <meta name="description" content="Grow your yoga centre with ShoutlyAI's automated social media content posting system. Plan, create, schedule, and publish engaging yoga content consistently across social platforms." />
+  <meta name="keywords" content="yoga centre social media automation, yoga studio marketing, yoga content posting, yoga social media management, automated content posting for yoga centres, yoga Instagram marketing, ShoutlyAI" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="ShoutlyAI" />
+  <link rel="canonical" href="https://shoutlyai.com/" />
+
+  <meta property="og:title" content="Yoga Centre Social Media Automation | ShoutlyAI" />
+  <meta property="og:description" content="Automate social media content posting for your yoga centre with ShoutlyAI. Save time, attract students, and grow your online presence." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shoutlyai.com/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yoga Centre Social Media Automation | ShoutlyAI" />
+  <meta name="twitter:description" content="Automated content posting and social media growth system for yoga centres, yoga studios, and wellness brands." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80" />
+
+  <style>
+    :root {
+      --primary: #245953;
+      --secondary: #408E91;
+      --accent: #E49393;
+      --cream: #FFF7E9;
+      --dark: #102C2B;
+      --text: #334155;
+      --muted: #64748B;
+      --white: #FFFFFF;
+      --soft: #F7FAF8;
+      --shadow: 0 18px 45px rgba(16, 44, 43, 0.14);
+      --radius: 24px;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 90px 0;
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(64, 142, 145, 0.12);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.86rem;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      line-height: 1.15;
+      color: var(--dark);
+      margin-bottom: 16px;
+      letter-spacing: -0.04em;
+    }
+
+    .section-text {
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 0;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: var(--white);
+      box-shadow: 0 14px 30px rgba(36, 89, 83, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 42px rgba(36, 89, 83, 0.36);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--primary);
+      border: 1px solid rgba(36, 89, 83, 0.18);
+    }
+
+    .btn-secondary:hover {
+      background: var(--cream);
+      transform: translateY(-3px);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(36, 89, 83, 0.1);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      font-size: 1.45rem;
+      font-weight: 950;
+      color: var(--dark);
+      letter-spacing: -0.04em;
+    }
+
+    .logo span {
+      color: var(--secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--secondary);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--primary);
+      color: var(--white);
+      border: 0;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top left, rgba(228, 147, 147, 0.35), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(64, 142, 145, 0.28), transparent 32%),
+        linear-gradient(135deg, #FFF7E9 0%, #F7FAF8 48%, #EAF7F6 100%);
+      padding: 100px 0 80px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 54px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.45rem, 5vw, 5rem);
+      line-height: 1.04;
+      color: var(--dark);
+      letter-spacing: -0.06em;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--secondary);
+    }
+
+    .hero p {
+      font-size: 1.13rem;
+      max-width: 640px;
+      color: var(--text);
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      max-width: 620px;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(36, 89, 83, 0.08);
+      padding: 18px;
+      border-radius: 20px;
+      box-shadow: 0 10px 24px rgba(16, 44, 43, 0.08);
+    }
+
+    .stat-card strong {
+      display: block;
+      color: var(--dark);
+      font-size: 1.45rem;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .stat-card span {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .hero-image-wrap {
+      position: relative;
+      padding: 16px;
+      border-radius: 36px;
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-image-wrap::before {
+      content: "Automated Yoga Content";
+      position: absolute;
+      left: -18px;
+      bottom: 42px;
+      z-index: 2;
+      background: var(--white);
+      color: var(--primary);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 900;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+      border-radius: 28px;
+      background: linear-gradient(135deg, var(--cream), #DFF3EF);
+    }
+
+    .trust-grid,
+    .services-grid,
+    .benefits-grid,
+    .testimonials-grid,
+    .process-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .trust-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .card {
+      background: var(--white);
+      padding: 28px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(36, 89, 83, 0.09);
+      box-shadow: 0 14px 36px rgba(16, 44, 43, 0.08);
+      transition: var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .icon {
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(64, 142, 145, 0.18), rgba(228, 147, 147, 0.18));
+      font-size: 1.55rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      color: var(--dark);
+      font-size: 1.18rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .about {
+      background: var(--soft);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .about-image {
+      height: 520px;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 34px;
+      box-shadow: var(--shadow);
+      background: linear-gradient(135deg, var(--cream), #DFF3EF);
+    }
+
+    .problem-list {
+      display: grid;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .problem-item {
+      display: flex;
+      gap: 14px;
+      background: var(--white);
+      padding: 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(36, 89, 83, 0.08);
+    }
+
+    .problem-item strong {
+      color: var(--dark);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .services-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .service-link {
+      margin-top: 18px;
+      display: inline-flex;
+      font-weight: 900;
+      color: var(--secondary);
+    }
+
+    .benefits {
+      background:
+        linear-gradient(135deg, rgba(36, 89, 83, 0.96), rgba(64, 142, 145, 0.92)),
+        url("https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1600&q=80") center/cover;
+      color: var(--white);
+    }
+
+    .benefits .section-title,
+    .benefits .section-text {
+      color: var(--white);
+    }
+
+    .benefits .section-badge {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+    }
+
+    .benefits-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .benefit-card {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(12px);
+      padding: 28px;
+      border-radius: var(--radius);
+    }
+
+    .benefit-card h3 {
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .benefit-card p {
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .gallery {
+      background: var(--cream);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-card {
+      background: var(--white);
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(36, 89, 83, 0.1);
+      box-shadow: 0 14px 34px rgba(16, 44, 43, 0.08);
+      transition: var(--transition);
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      background: linear-gradient(135deg, #DFF3EF, var(--cream));
+    }
+
+    .gallery-content {
+      padding: 16px;
+    }
+
+    .gallery-content h3 {
+      font-size: 1rem;
+      color: var(--dark);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .hashtags {
+      color: var(--secondary);
+      font-size: 0.82rem;
+      font-weight: 800;
+      line-height: 1.6;
+    }
+
+    .process-grid {
+      grid-template-columns: repeat(4, 1fr);
+      counter-reset: step;
+    }
+
+    .process-card {
+      position: relative;
+      background: var(--white);
+      padding: 30px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(36, 89, 83, 0.1);
+      box-shadow: 0 14px 34px rgba(16, 44, 43, 0.08);
+    }
+
+    .process-card::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: inline-flex;
+      width: 46px;
+      height: 46px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: var(--white);
+      font-weight: 950;
+      margin-bottom: 18px;
+    }
+
+    .testimonials {
+      background: var(--soft);
+    }
+
+    .testimonials-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .quote {
+      font-size: 2rem;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .reviewer {
+      margin-top: 20px;
+      font-weight: 900;
+      color: var(--dark);
+    }
+
+    .faq-grid {
+      display: grid;
+      gap: 14px;
+      max-width: 900px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid rgba(36, 89, 83, 0.1);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(16, 44, 43, 0.06);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 20px;
+      text-align: left;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      cursor: pointer;
+      font-weight: 900;
+      color: var(--dark);
+      font-size: 1rem;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 20px;
+      color: var(--muted);
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .final-cta {
+      background:
+        radial-gradient(circle at top left, rgba(228, 147, 147, 0.32), transparent 35%),
+        linear-gradient(135deg, var(--cream), #EAF7F6);
+      text-align: center;
+    }
+
+    .final-cta .section-text {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer {
+      background: var(--dark);
+      color: rgba(255, 255, 255, 0.78);
+      padding: 60px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 34px;
+      margin-bottom: 36px;
+    }
+
+    footer h3,
+    footer h4 {
+      color: var(--white);
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 10px;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .copyright {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-grid,
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .services-grid,
+      .benefits-grid,
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .hero-image {
+        height: 460px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        left: 4%;
+        right: 4%;
+        top: 82px;
+        background: var(--white);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+        padding: 22px;
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .navbar > .btn {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 70px;
+      }
+
+      .hero-stats,
+      .trust-grid,
+      .services-grid,
+      .benefits-grid,
+      .testimonials-grid,
+      .process-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-image,
+      .about-image {
+        height: 360px;
+      }
+
+      .hero-image-wrap::before {
+        left: 16px;
+        bottom: 28px;
+        font-size: 0.8rem;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://shoutlyai.com/",
+        "name": "ShoutlyAI",
+        "url": "https://shoutlyai.com/",
+        "description": "ShoutlyAI is a social media automated content posting platform for businesses, wellness brands, yoga centres, and service providers.",
+        "sameAs": [
+          "https://shoutlyai.com/"
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://shoutlyai.com/",
+        "name": "Yoga Centre Social Media Automation",
+        "serviceType": "Automated Social Media Content Posting",
+        "provider": {
+          "@id": "https://shoutlyai.com/"
+        },
+        "areaServed": "Global",
+        "description": "Automated social media content planning, creation, scheduling, and posting solution for yoga centres and wellness studios."
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://shoutlyai.com/",
+        "name": "ShoutlyAI",
+        "url": "https://shoutlyai.com/",
+        "description": "Social media automation platform helping yoga centres publish consistent content and improve digital visibility.",
+        "priceRange": "$$"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How can ShoutlyAI help a yoga centre grow online?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ShoutlyAI helps yoga centres automate social media content posting, maintain consistency, promote classes, educate audiences, and improve digital visibility."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is social media automation useful for yoga studios?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Social media automation helps yoga studios post regularly, save time, build trust, attract local students, and promote workshops or class schedules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can ShoutlyAI create content for yoga centre Instagram pages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ShoutlyAI supports automated content posting systems that can help yoga centres maintain a professional and consistent Instagram presence."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What type of content can a yoga centre post using automation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yoga centres can post class promotions, wellness tips, yoga poses, breathing techniques, event updates, testimonials, offers, and educational content."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does automated posting improve yoga centre branding?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Consistent automated posting improves brand recall, builds credibility, and helps yoga centres maintain a premium digital presence."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do all enquiry buttons on this page lead to ShoutlyAI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. All main CTA buttons and enquiry links on this page redirect to https://shoutlyai.com/"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="https://shoutlyai.com/" class="logo">Shoutly<span>AI</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="https://shoutlyai.com/" class="btn btn-primary">Start Automation</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-badge">🧘 Social Media Automation for Yoga Centres</span>
+          <h1>Grow Your Yoga Centre with Automated Social Media Content Posting</h1>
+          <p>
+            ShoutlyAI helps yoga centres, wellness studios, meditation trainers, and fitness communities publish consistent, premium, SEO-friendly social media content without daily manual effort.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://shoutlyai.com/" class="btn btn-primary">Automate My Yoga Posts</a>
+            <a href="https://shoutlyai.com/" class="btn btn-secondary">Explore ShoutlyAI</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <strong>24/7</strong>
+              <span>Content Posting Support</span>
+            </div>
+            <div class="stat-card">
+              <strong>10x</strong>
+              <span>Better Consistency</span>
+            </div>
+            <div class="stat-card">
+              <strong>100%</strong>
+              <span>CTA-Focused Growth</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80"
+            width="900"
+            height="560"
+            loading="eager"
+            alt="Yoga centre social media automation for wellness studio growth"
+            onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22560%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23DFF3EF%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2230%22 font-family=%22Arial%22%3EYoga Centre Automation%3C/text%3E%3C/svg%3E';"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trust">
+      <div class="container">
+        <span class="section-badge">Why Yoga Centres Choose Automation</span>
+        <h2 class="section-title">Consistent content builds trust before students even enter your studio</h2>
+        <p class="section-text">
+          Yoga is built on discipline, rhythm, and consistency. Your social media should reflect the same energy. ShoutlyAI helps your yoga centre stay visible, valuable, and professionally active online.
+        </p>
+
+        <div class="trust-grid">
+          <div class="card">
+            <div class="icon">📅</div>
+            <h3>Consistent Posting</h3>
+            <p>Keep your yoga centre active online with regular social media content that attracts students and builds credibility.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🧘</div>
+            <h3>Yoga-Focused Content</h3>
+            <p>Share yoga poses, breathing tips, wellness education, class updates, and studio promotions with a polished content flow.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">📈</div>
+            <h3>Brand Growth</h3>
+            <p>Improve your digital presence and create a premium wellness brand image across social platforms.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Time Saving</h3>
+            <p>Reduce manual posting work so your team can focus on classes, students, wellness programs, and community building.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <img
+            class="about-image"
+            src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80"
+            width="900"
+            height="520"
+            loading="lazy"
+            alt="Yoga studio digital marketing and automated social media posting"
+            onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22520%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23FFF7E9%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2230%22 font-family=%22Arial%22%3EYoga Studio Marketing%3C/text%3E%3C/svg%3E';"
+          />
+        </div>
+
+        <div>
+          <span class="section-badge">Problem → Solution</span>
+          <h2 class="section-title">Your yoga centre needs visibility, not random posting</h2>
+          <p class="section-text">
+            Many yoga centres depend on referrals, seasonal enquiries, and inconsistent social media activity. Without regular content, potential students may not discover your classes, workshops, offers, or wellness programs.
+          </p>
+
+          <div class="problem-list">
+            <div class="problem-item">
+              <span>❌</span>
+              <div>
+                <strong>Problem: Irregular social media posting</strong>
+                <p>When your page looks inactive, new students may assume your yoga centre is not actively running classes.</p>
+              </div>
+            </div>
+
+            <div class="problem-item">
+              <span>✅</span>
+              <div>
+                <strong>Solution: Automated content posting with ShoutlyAI</strong>
+                <p>ShoutlyAI helps your yoga centre publish consistent, relevant, and engaging content designed for trust and visibility.</p>
+              </div>
+            </div>
+
+            <div class="problem-item">
+              <span>🌿</span>
+              <div>
+                <strong>Result: Better branding and more enquiries</strong>
+                <p>Promote yoga classes, meditation sessions, wellness events, and memberships with a professional content system.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <span class="section-badge">Yoga Centre Marketing Services</span>
+        <h2 class="section-title">Automated content solutions built for yoga and wellness businesses</h2>
+        <p class="section-text">
+          ShoutlyAI supports yoga centres with consistent content workflows that make your brand look active, trustworthy, and student-friendly.
+        </p>
+
+        <div class="services-grid">
+          <div class="card">
+            <div class="icon">📲</div>
+            <h3>Instagram Content Posting</h3>
+            <p>Publish yoga tips, pose education, class reminders, and studio updates to maintain a strong Instagram presence.</p>
+            <a href="https://shoutlyai.com/" class="service-link">Start Posting →</a>
+          </div>
+
+          <div class="card">
+            <div class="icon">🧘‍♀️</div>
+            <h3>Yoga Class Promotions</h3>
+            <p>Promote beginner yoga, power yoga, prenatal yoga, meditation, and wellness programs with conversion-focused posts.</p>
+            <a href="https://shoutlyai.com/" class="service-link">Promote Classes →</a>
+          </div>
+
+          <div class="card">
+            <div class="icon">📝</div>
+            <h3>Content Calendar Automation</h3>
+            <p>Plan weekly and monthly yoga content themes so your studio never runs out of ideas or posting consistency.</p>
+            <a href="https://shoutlyai.com/" class="service-link">Build Calendar →</a>
+          </div>
+
+          <div class="card">
+            <div class="icon">🌱</div>
+            <h3>Wellness Education Posts</h3>
+            <p>Share breathing techniques, mindfulness tips, flexibility advice, posture correction, and healthy lifestyle content.</p>
+            <a href="https://shoutlyai.com/" class="service-link">Create Wellness Content →</a>
+          </div>
+
+          <div class="card">
+            <div class="icon">⭐</div>
+            <h3>Review & Testimonial Content</h3>
+            <p>Turn student feedback and transformation stories into trust-building social proof for your yoga centre.</p>
+            <a href="https://shoutlyai.com/" class="service-link">Grow Trust →</a>
+          </div>
+
+          <div class="card">
+            <div class="icon">🎯</div>
+            <h3>Enquiry-Focused CTAs</h3>
+            <p>Use strategic call-to-action content to guide potential students from social media engagement to enquiry intent.</p>
+            <a href="https://shoutlyai.com/" class="service-link">Get Enquiries →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" id="benefits">
+      <div class="container">
+        <span class="section-badge">Business Benefits</span>
+        <h2 class="section-title">Why automated posting is powerful for yoga centre growth</h2>
+        <p class="section-text">
+          Social media automation helps your yoga centre maintain discipline online, create authority, educate students, and promote offers with less manual effort.
+        </p>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <h3>Improve Local Visibility</h3>
+            <p>Stay active in front of nearby students searching for yoga classes, wellness workshops, and meditation sessions.</p>
+          </div>
+
+          <div class="benefit-card">
+            <h3>Build Premium Brand Perception</h3>
+            <p>A polished and consistent feed makes your yoga centre look more professional, reliable, and student-focused.</p>
+          </div>
+
+          <div class="benefit-card">
+            <h3>Promote Offers Faster</h3>
+            <p>Share trial classes, monthly packages, seasonal workshops, and special yoga events through planned content.</p>
+          </div>
+
+          <div class="benefit-card">
+            <h3>Educate Your Audience</h3>
+            <p>Use content to explain yoga benefits, posture improvement, stress relief, breathing practices, and lifestyle wellness.</p>
+          </div>
+
+          <div class="benefit-card">
+            <h3>Save Daily Effort</h3>
+            <p>Reduce the pressure of manually thinking, designing, and posting every day for your yoga centre page.</p>
+          </div>
+
+          <div class="benefit-card">
+            <h3>Increase Student Trust</h3>
+            <p>Regular content signals that your yoga centre is active, organized, knowledgeable, and ready to serve students.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <span class="section-badge">Image Gallery</span>
+        <h2 class="section-title">Yoga centre content ideas your audience will love</h2>
+        <p class="section-text">
+          A dedicated image gallery with wellness-focused visuals, SEO-friendly alt text, and hashtags for yoga centre content inspiration.
+        </p>
+
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga centre meditation class content for social media automation" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23DFF3EF%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EYoga Content%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Meditation Class Promotion</h3>
+              <p class="hashtags">#YogaCentre #Meditation #WellnessMarketing #ShoutlyAI</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga posture education post for yoga studio Instagram content" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23DFF3EF%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EYoga Posture%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Yoga Pose Education</h3>
+              <p class="hashtags">#YogaPose #YogaStudio #ContentAutomation #FitnessContent</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga breathing technique content for wellness social media posts" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23DFF3EF%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EBreathing Practice%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Breathing Practice Tips</h3>
+              <p class="hashtags">#Pranayama #WellnessTips #YogaMarketing #SocialMedia</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga studio class schedule post for automated social media posting" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23DFF3EF%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EYoga Schedule%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Class Schedule Updates</h3>
+              <p class="hashtags">#YogaClasses #StudioGrowth #AutomatedPosting #ShoutlyAI</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga workshop content marketing for yoga centre promotion" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23DFF3EF%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EYoga Workshop%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Workshop Promotion</h3>
+              <p class="hashtags">#YogaWorkshop #Mindfulness #YogaBusiness #DigitalGrowth</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1532798442725-41036acc7489?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Wellness lifestyle content for yoga centre social media branding" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23FFF7E9%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EWellness Branding%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Wellness Lifestyle Branding</h3>
+              <p class="hashtags">#WellnessBrand #YogaLife #HealthyLiving #BrandGrowth</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga instructor personal brand content for social media automation" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23FFF7E9%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EYoga Instructor%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Instructor Branding</h3>
+              <p class="hashtags">#YogaInstructor #PersonalBrand #ContentPosting #ShoutlyAI</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga community social media content for studio engagement" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%221100%25%22 fill=%22%23FFF7E9%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EYoga Community%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Community Engagement</h3>
+              <p class="hashtags">#YogaCommunity #StudentEngagement #SocialGrowth #Wellness</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1524863479829-916d8e77f114?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Mindfulness content ideas for yoga centre digital marketing" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23FFF7E9%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EMindfulness%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Mindfulness Content</h3>
+              <p class="hashtags">#Mindfulness #YogaContent #DigitalMarketing #Automation</p>
+            </div>
+          </article>
+
+          <article class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Yoga centre transformation story post for social media trust building" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22500%22 height=%22210%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23FFF7E9%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23245953%22 font-size=%2220%22 font-family=%22Arial%22%3EYoga Growth%3C/text%3E%3C/svg%3E';" />
+            <div class="gallery-content">
+              <h3>Student Transformation Stories</h3>
+              <p class="hashtags">#YogaResults #StudentStories #TrustBuilding #YogaCentre</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <span class="section-badge">Simple Growth Process</span>
+        <h2 class="section-title">From content planning to consistent yoga centre growth</h2>
+        <p class="section-text">
+          ShoutlyAI simplifies your yoga centre content workflow through a clear automation process built for consistency and brand visibility.
+        </p>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <h3>Strategy</h3>
+            <p>Define your yoga centre audience, services, class types, and content goals.</p>
+          </div>
+
+          <div class="process-card">
+            <h3>Content Creation</h3>
+            <p>Build content around yoga education, class promotions, wellness tips, and student trust.</p>
+          </div>
+
+          <div class="process-card">
+            <h3>Automation</h3>
+            <p>Schedule and publish content consistently without depending on daily manual posting.</p>
+          </div>
+
+          <div class="process-card">
+            <h3>Growth</h3>
+            <p>Improve online visibility, brand recall, and enquiry opportunities for your yoga centre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <span class="section-badge">Client Feedback</span>
+        <h2 class="section-title">What wellness business owners say about consistent posting</h2>
+        <p class="section-text">
+          Professional social media presence helps wellness brands build stronger trust with students and prospects.
+        </p>
+
+        <div class="testimonials-grid">
+          <div class="card">
+            <div class="quote">“</div>
+            <p>Our yoga studio looked more active and organized once we started using automated content planning. It helped us communicate better with new students.</p>
+            <div class="reviewer">Ananya R. — Yoga Studio Owner</div>
+          </div>
+
+          <div class="card">
+            <div class="quote">“</div>
+            <p>Before automation, we posted only when we had time. A consistent content system made our wellness brand look much more professional.</p>
+            <div class="reviewer">Meera S. — Wellness Coach</div>
+          </div>
+
+          <div class="card">
+            <div class="quote">“</div>
+            <p>Automated social media posting helped us promote workshops, beginner batches, and breathing sessions without last-minute content stress.</p>
+            <div class="reviewer">Karthik V. — Meditation Centre Manager</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <span class="section-badge">SEO FAQs</span>
+        <h2 class="section-title">Frequently asked questions about yoga centre social media automation</h2>
+        <p class="section-text">
+          Get clear answers on how automated content posting can support yoga centre branding, visibility, and lead generation.
+        </p>
+
+        <div class="faq-grid">
+          <div class="faq-item active">
+            <button class="faq-question">How can ShoutlyAI help a yoga centre grow online? <span>+</span></button>
+            <div class="faq-answer">
+              ShoutlyAI helps yoga centres automate social media content posting, maintain consistency, promote classes, educate audiences, and improve digital visibility.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Is social media automation useful for yoga studios? <span>+</span></button>
+            <div class="faq-answer">
+              Yes. Social media automation helps yoga studios post regularly, save time, build trust, attract local students, and promote workshops or class schedules.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">What content can a yoga centre post using automation? <span>+</span></button>
+            <div class="faq-answer">
+              Yoga centres can post class promotions, wellness tips, yoga poses, breathing techniques, event updates, testimonials, offers, and educational content.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Can automated posting improve yoga centre branding? <span>+</span></button>
+            <div class="faq-answer">
+              Yes. Consistent automated posting improves brand recall, builds credibility, and helps yoga centres maintain a premium digital presence.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Can ShoutlyAI support Instagram content for yoga centres? <span>+</span></button>
+            <div class="faq-answer">
+              ShoutlyAI supports automated content posting workflows that help yoga centres maintain a consistent and professional Instagram presence.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Do all enquiry buttons redirect to ShoutlyAI? <span>+</span></button>
+            <div class="faq-answer">
+              Yes. All main enquiry buttons and CTA links on this landing page redirect to https://shoutlyai.com/"section final-cta" id="start">
+      <div class="container">
+        <span class="section-badge">Ready to Grow?</span>
+        <h2 class="section-title">Make your yoga centre visible every day with automated content posting</h2>
+        <p class="section-text">
+          Stop depending on random posting. Build a consistent, premium, and growth-focused social media presence for your yoga centre with ShoutlyAI.
+        </p>
+        <a href="https://shoutlyai.com/" class="btn btn-primary">Start with ShoutlyAI Today</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h3>ShoutlyAI</h3>
+        <p>
+          ShoutlyAI is a social media automated content posting platform helping yoga centres, wellness brands, and service businesses stay consistent online.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Grow with Automation</h4>
+        <p>Launch a consistent social media system for your yoga centre.</p>
+        <br />
+        <a href="https://shoutlyai.com/" class="btn btn-primary">Contact ShoutlyAI</a>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      © 2026 ShoutlyAI. All rights reserved. Social media automation for yoga centres and wellness businesses.
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".faq-question").forEach((button) => {
+      button.addEventListener("click", () => {
+        const faqItem = button.parentElement;
+        faqItem.classList.toggle("active");
+      });
+    });
+  </script>
+
+</body>
+</html>

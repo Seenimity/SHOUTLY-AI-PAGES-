@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sweets & Namkeen Store Social Media Automation | ShoutlyAI</title>
+
+  <meta name="description" content="Grow your sweets and namkeen store with ShoutlyAI's automated social media content posting platform. Promote mithai, snacks, festive gift boxes, offers, reels, and customer engagement content consistently." />
+  <meta name="keywords" content="sweets store social media automation, namkeen store marketing, mithai shop Instagram content, sweet shop content posting, automated content posting for sweets shops, namkeen business digital marketing, Indian sweets marketing, ShoutlyAI" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="ShoutlyAI" />
+  <link rel="canonical" href="https://shoutlyai.com/" />
+
+  <meta property="og:title" content="Sweets & Namkeen Store Social Media Automation | ShoutlyAI" />
+  <meta property="og:description" content="Automate content posting for your sweets or namkeen store. Promote mithai, snacks, gift boxes, festive offers, reels, and customer engagement with ShoutlyAI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shoutlyai.com/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1605197181726-e3bd08490ba1?auto=format&fit=crop&w=1200&q=80" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sweets & Namkeen Store Social Media Automation | ShoutlyAI" />
+  <meta name="twitter:description" content="Automated content posting for sweet shops, namkeen stores, mithai brands, snack businesses, and festive gift box sellers." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1605197181726-e3bd08490ba1?auto=format&fit=crop&w=1200&q=80" />
+
+  <style>
+    :root {
+      --primary: #9A3412;
+      --secondary: #EA580C;
+      --accent: #F59E0B;
+      --gold: #FACC15;
+      --pink: #DB2777;
+      --cream: #FFF7ED;
+      --yellow-soft: #FEF3C7;
+      --rose-soft: #FCE7F3;
+      --dark: #431407;
+      --text: #44403C;
+      --muted: #78716C;
+      --white: #FFFFFF;
+      --soft: #FAFAF9;
+      --shadow: 0 18px 45px rgba(67, 20, 7, 0.15);
+      --radius: 24px;
+      --transition: all 0.3s ease;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .container { width: min(1180px, 92%); margin: auto; }
+    .section { padding: 90px 0; }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16);
+      color: var(--primary);
+      font-weight: 900;
+      font-size: 0.86rem;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3.15rem);
+      line-height: 1.15;
+      color: var(--dark);
+      margin-bottom: 16px;
+      letter-spacing: -0.045em;
+    }
+
+    .section-text {
+      max-width: 740px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 900;
+      transition: var(--transition);
+      border: 0;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--secondary), var(--accent));
+      color: var(--white);
+      box-shadow: 0 14px 30px rgba(234, 88, 12, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 42px rgba(234, 88, 12, 0.38);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--primary);
+      border: 1px solid rgba(154, 52, 18, 0.18);
+    }
+
+    .btn-secondary:hover {
+      background: var(--cream);
+      transform: translateY(-3px);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(154, 52, 18, 0.09);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      font-size: 1.45rem;
+      font-weight: 950;
+      color: var(--dark);
+      letter-spacing: -0.04em;
+    }
+
+    .logo span { color: var(--secondary); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: var(--dark);
+    }
+
+    .nav-links a:hover { color: var(--secondary); }
+
+    .menu-toggle {
+      display: none;
+      background: var(--primary);
+      color: var(--white);
+      border: 0;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .hero {
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top left, rgba(250, 204, 21, 0.34), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(219, 39, 119, 0.2), transparent 32%),
+        linear-gradient(135deg, #FFF7ED 0%, #FEF3C7 48%, #FCE7F3 100%);
+      padding: 100px 0 80px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 54px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.45rem, 5vw, 5rem);
+      line-height: 1.04;
+      color: var(--dark);
+      letter-spacing: -0.06em;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 1.13rem;
+      max-width: 660px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      max-width: 620px;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(154, 52, 18, 0.08);
+      padding: 18px;
+      border-radius: 20px;
+      box-shadow: 0 10px 24px rgba(67, 20, 7, 0.08);
+    }
+
+    .stat-card strong {
+      display: block;
+      color: var(--dark);
+      font-size: 1.45rem;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .stat-card span {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    .hero-image-wrap {
+      position: relative;
+      padding: 16px;
+      border-radius: 36px;
+      background: rgba(255, 255, 255, 0.74);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-image-wrap::before {
+      content: "Automated Sweet Shop Content";
+      position: absolute;
+      left: -18px;
+      bottom: 42px;
+      z-index: 2;
+      background: var(--white);
+      color: var(--primary);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 950;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-image, .about-image {
+      width: 100%;
+      object-fit: cover;
+      background: linear-gradient(135deg, var(--cream), var(--yellow-soft));
+    }
+
+    .hero-image {
+      height: 560px;
+      border-radius: 28px;
+    }
+
+    .about-image {
+      height: 520px;
+      border-radius: 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .trust-grid, .services-grid, .benefits-grid, .testimonials-grid, .process-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .trust-grid { grid-template-columns: repeat(4, 1fr); }
+    .services-grid, .benefits-grid, .testimonials-grid { grid-template-columns: repeat(3, 1fr); }
+    .process-grid { grid-template-columns: repeat(4, 1fr); counter-reset: step; }
+
+    .card, .process-card {
+      background: var(--white);
+      padding: 28px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(154, 52, 18, 0.08);
+      box-shadow: 0 14px 36px rgba(67, 20, 7, 0.08);
+      transition: var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .icon {
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(234, 88, 12, 0.14), rgba(219, 39, 119, 0.12));
+      font-size: 1.55rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3, .process-card h3 {
+      color: var(--dark);
+      font-size: 1.18rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .card p, .process-card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .about { background: var(--soft); }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .problem-list {
+      display: grid;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .problem-item {
+      display: flex;
+      gap: 14px;
+      background: var(--white);
+      padding: 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(154, 52, 18, 0.08);
+    }
+
+    .problem-item strong {
+      color: var(--dark);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .service-link {
+      margin-top: 18px;
+      display: inline-flex;
+      font-weight: 950;
+      color: var(--primary);
+    }
+
+    .benefits {
+      background:
+        linear-gradient(135deg, rgba(67, 20, 7, 0.94), rgba(154, 52, 18, 0.86), rgba(245, 158, 11, 0.68)),
+        url("https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=1600&q=80") center/cover;
+      color: var(--white);
+    }
+
+    .benefits .section-title, .benefits .section-text { color: var(--white); }
+
+    .benefits .section-badge {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+    }
+
+    .benefit-card {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(12px);
+      padding: 28px;
+      border-radius: var(--radius);
+    }
+
+    .benefit-card h3 { color: var(--white); margin-bottom: 8px; }
+    .benefit-card p { color: rgba(255, 255, 255, 0.86); }
+
+    .gallery { background: var(--cream); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-card {
+      background: var(--white);
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(154, 52, 18, 0.08);
+      box-shadow: 0 14px 34px rgba(67, 20, 7, 0.08);
+      transition: var(--transition);
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      background: linear-gradient(135deg, var(--cream), var(--yellow-soft));
+    }
+
+    .gallery-content { padding: 16px; }
+
+    .gallery-content h3 {
+      font-size: 1rem;
+      color: var(--dark);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .hashtags {
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 850;
+      line-height: 1.6;
+    }
+
+    .process-card::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: inline-flex;
+      width: 46px;
+      height: 46px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--secondary), var(--accent));
+      color: var(--white);
+      font-weight: 950;
+      margin-bottom: 18px;
+    }
+
+    .testimonials { background: var(--soft); }
+
+    .quote {
+      font-size: 2rem;
+      color: var(--primary);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .reviewer {
+      margin-top: 20px;
+      font-weight: 950;
+      color: var(--dark);
+    }
+
+    .faq-grid {
+      display: grid;
+      gap: 14px;
+      max-width: 900px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid rgba(154, 52, 18, 0.08);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(67, 20, 7, 0.06);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 20px;
+      text-align: left;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      cursor: pointer;
+      font-weight: 950;
+      color: var(--dark);
+      font-size: 1rem;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 20px;
+      color: var(--muted);
+    }
+
+    .faq-item.active .faq-answer { display: block; }
+
+    .final-cta {
+      background:
+        radial-gradient(circle at top left, rgba(250, 204, 21, 0.3), transparent 32%),
+        radial-gradient(circle at bottom right, rgba(219, 39, 119, 0.18), transparent 34%),
+        linear-gradient(135deg, var(--cream), var(--yellow-soft));
+      text-align: center;
+    }
+
+    .final-cta .section-text { margin-left: auto; margin-right: auto; }
+
+    footer {
+      background: var(--dark);
+      color: rgba(255, 255, 255, 0.78);
+      padding: 60px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 34px;
+      margin-bottom: 36px;
+    }
+
+    footer h3, footer h4 { color: var(--white); margin-bottom: 14px; }
+
+    .footer-links {
+      display: grid;
+      gap: 10px;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    .copyright {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .trust-grid, .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid, .benefits-grid, .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+      .hero-image { height: 460px; }
+    }
+
+    @media (max-width: 760px) {
+      .menu-toggle { display: inline-flex; }
+
+      .nav-links {
+        position: absolute;
+        left: 4%;
+        right: 4%;
+        top: 82px;
+        background: var(--white);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+        padding: 22px;
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links.active { display: flex; }
+      .navbar > .btn { display: none; }
+      .hero { padding-top: 70px; }
+
+      .hero-stats, .trust-grid, .services-grid, .benefits-grid, .testimonials-grid, .process-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid { grid-template-columns: 1fr; }
+      .hero-image, .about-image { height: 360px; }
+
+      .hero-image-wrap::before {
+        left: 16px;
+        bottom: 28px;
+        font-size: 0.8rem;
+      }
+
+      .section { padding: 64px 0; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://shoutlyai.com/",
+        "name": "ShoutlyAI",
+        "url": "https://shoutlyai.com/",
+        "description": "ShoutlyAI is a social media automated content posting platform for sweets stores, namkeen shops, mithai brands, snack businesses, bakeries, and service providers."
+      },
+      {
+        "@type": "Service",
+        "@id": "https://shoutlyai.com/",
+        "name": "Sweets and Namkeen Store Social Media Automation",
+        "serviceType": "Automated Social Media Content Posting",
+        "provider": {
+          "@id": "https://shoutlyai.com/"
+        },
+        "areaServed": "Global",
+        "description": "Automated social media content planning, creation, scheduling, and posting solution for sweets stores, namkeen shops, mithai brands, snack businesses, festive gift box sellers, and traditional food stores."
+      },
+      {
+        "@type": "Store",
+        "@id": "https://shoutlyai.com/",
+        "name": "ShoutlyAI",
+        "url": "https://shoutlyai.com/",
+        "description": "Social media automation platform helping sweets and namkeen stores publish consistent product content and improve digital visibility.",
+        "priceRange": "$$"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="https://shoutlyai.com/" class="logo">Shoutly<span>AI</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="https://shoutlyai.com/" class="btn btn-primary">Start Automation</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-badge">🍬 Social Media Automation for Sweets & Namkeen Stores</span>
+          <h1>Grow Your Sweets & Namkeen Store with Automated Social Media Content Posting</h1>
+          <p>
+            ShoutlyAI helps sweet shops, namkeen stores, mithai brands, snack businesses, and festive gift box sellers publish consistent, festive, product-focused, and engagement-ready social media content without daily manual effort.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://shoutlyai.com/" class="btn btn-primary">Automate My Store Posts</a>
+            <a href="https://shoutlyai.com/" class="btn btn-secondary">Explore ShoutlyAI</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card"><strong>24/7</strong><span>Posting Support</span></div>
+            <div class="stat-card"><strong>10x</strong><span>Better Consistency</span></div>
+            <div class="stat-card"><strong>100%</strong><span>CTA-Focused Growth</span></div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1605197181726-e3bd08490ba1?auto=format&fit=crop&w=900&q=80"
+            width="900"
+            height="560"
+            loading="eager"
+            alt="Sweets and namkeen store social media automation for mithai and snack business growth"
+            onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22560%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23FFF7ED%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%239A3412%22 font-size=%2230%22 font-family=%22Arial%22%3ESweets Store Content Automation%3C/text%3E%3C/svg%3E';"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trust">
+      <div class="container">
+        <span class="section-badge">Why Sweet Shops Need Automation</span>
+        <h2 class="section-title">Festive cravings and snack orders grow with consistent visibility</h2>
+        <p class="section-text">
+          Sweets and namkeen stores grow when mithai boxes, fresh snacks, festival hampers, combo offers, and gifting content appear consistently. ShoutlyAI keeps your store visible during everyday cravings and seasonal demand.
+        </p>
+
+        <div class="trust-grid">
+          <div class="card"><div class="icon">📅</div><h3>Consistent Product Posting</h3><p>Promote sweets, namkeen, snacks, festive boxes, corporate hampers, family packs, and combo offers regularly.</p></div>
+          <div class="card"><div class="icon">🍯</div><h3>Mithai-Focused Content</h3><p>Showcase laddus, kaju katli, gulab jamun, barfi, rasgulla, halwa, fresh namkeen, mixtures, and gift boxes.</p></div>
+          <div class="card"><div class="icon">📈</div><h3>Better Local Visibility</h3><p>Build visibility for people searching for sweet shops, namkeen stores, festival sweets, and snack stores nearby.</p></div>
+          <div class="card"><div class="icon">⚡</div><h3>Less Manual Effort</h3><p>Save time on content planning while keeping your sweets store page active, attractive, and professional.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <img
+            class="about-image"
+            src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=80"
+            width="900"
+            height="520"
+            loading="lazy"
+            alt="Sweets and namkeen store digital marketing and automated snack content posting"
+            onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22520%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23FEF3C7%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%239A3412%22 font-size=%2230%22 font-family=%22Arial%22%3ESweets and Namkeen Marketing%3C/text%3E%3C/svg%3E';"
+          />
+        </div>
+
+        <div>
+          <span class="section-badge">Problem → Solution</span>
+          <h2 class="section-title">Your store needs more than festival-only posts</h2>
+          <p class="section-text">
+            Many sweets and namkeen stores post only during Diwali, weddings, or special offers. But customers need repeated reminders about fresh sweets, snack varieties, gifting options, and daily cravings before they order or visit.
+          </p>
+
+          <div class="problem-list">
+            <div class="problem-item"><span>❌</span><div><strong>Problem: Irregular posting reduces customer recall</strong><p>If your page looks inactive, customers may forget your fresh mithai, namkeen packs, festive hampers, or delivery options.</p></div></div>
+            <div class="problem-item"><span>✅</span><div><strong>Solution: Automated content posting with ShoutlyAI</strong><p>ShoutlyAI helps publish sweets reels, namkeen posts, festival offers, gift box highlights, customer reviews, and CTA-focused content consistently.</p></div></div>
+            <div class="problem-item"><span>🎁</span><div><strong>Result: Better gifting demand and stronger store branding</strong><p>Keep your store top-of-mind for celebrations, festivals, weddings, corporate gifting, family snacks, and everyday sweet cravings.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <span class="section-badge">Sweets & Namkeen Marketing Services</span>
+        <h2 class="section-title">Automated content solutions for sweets and namkeen stores</h2>
+        <p class="section-text">
+          ShoutlyAI supports traditional food stores with content workflows that make your brand look fresh, festive, premium, and order-ready.
+        </p>
+
+        <div class="services-grid">
+          <div class="card"><div class="icon">📲</div><h3>Instagram Content Posting</h3><p>Publish sweet reels, snack photos, festive hampers, customer moments, and offer updates regularly.</p><a href="https://shoutlyai.com/" class="service-link">Start Posting →</a></div>
+          <div class="card"><div class="icon">🍬</div><h3>Mithai Menu Promotion</h3><p>Promote kaju katli, laddus, barfi, gulab jamun, rasmalai, halwa, milk sweets, and premium assorted boxes.</p><a href="https://shoutlyai.com/" class="service-link">Promote Sweets →</a></div>
+          <div class="card"><div class="icon">🥨</div><h3>Namkeen & Snack Campaigns</h3><p>Plan campaigns around mixtures, sev, murukku, chips, spicy snacks, family packs, tea-time combos, and travel packs.</p><a href="https://shoutlyai.com/" class="service-link">Promote Namkeen →</a></div>
+          <div class="card"><div class="icon">🎁</div><h3>Festival & Gift Box Offers</h3><p>Create campaigns for Diwali boxes, wedding sweets, corporate hampers, return gifts, seasonal packs, and celebration combos.</p><a href="https://shoutlyai.com/" class="service-link">Promote Gifting →</a></div>
+          <div class="card"><div class="icon">🎥</div><h3>Reel Ideas for Sweet Shops</h3><p>Create reel ideas for sweet making, box packing, fresh batches, namkeen frying, gift hamper reveals, and customer pickups.</p><a href="https://shoutlyai.com/" class="service-link">Create Reels →</a></div>
+          <div class="card"><div class="icon">🎯</div><h3>Order & Enquiry CTAs</h3><p>Use strategic CTA content to guide customers toward store visits, bulk orders, gifting enquiries, and delivery requests.</p><a href="https://shoutlyai.com/" class="service-link">Get Enquiries →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" id="benefits">
+      <div class="container">
+        <span class="section-badge">Business Benefits</span>
+        <h2 class="section-title">Why automated posting is powerful for sweets and namkeen growth</h2>
+        <p class="section-text">
+          Sweet shops need freshness, festive recall, gifting visibility, and product variety. Social media automation helps your store stay visible without daily content stress.
+        </p>
+
+        <div class="benefits-grid">
+          <div class="benefit-card"><h3>Improve Local Reach</h3><p>Stay visible to people searching for sweets shops, namkeen stores, festival sweets, snack packs, and gifting stores nearby.</p></div>
+          <div class="benefit-card"><h3>Build Sweet Cravings</h3><p>Consistent mithai, snack, and hamper visuals create stronger interest in your products and store experience.</p></div>
+          <div class="benefit-card"><h3>Promote Offers Clearly</h3><p>Share festive offers, sweet boxes, namkeen combos, family packs, wedding orders, and corporate gifting campaigns with ease.</p></div>
+          <div class="benefit-card"><h3>Highlight Product Variety</h3><p>Showcase sweets, namkeen, dry fruit boxes, snack packs, gift hampers, premium assortments, and seasonal specials.</p></div>
+          <div class="benefit-card"><h3>Save Daily Effort</h3><p>Reduce the pressure of manually planning, designing, writing, and posting sweets store content every day.</p></div>
+          <div class="benefit-card"><h3>Increase Customer Trust</h3><p>Regular posts prove that your store is fresh, hygienic, festive-ready, and ready for orders or visits.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <span class="section-badge">Image Gallery</span>
+        <h2 class="section-title">Sweets and namkeen content ideas for festive social media growth</h2>
+        <p class="section-text">
+          A dedicated image gallery with sweets and snacks-focused visuals, SEO-friendly alt text, and hashtags for store content inspiration.
+        </p>
+
+        <div class="gallery-grid">
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1605197181726-e3bd08490ba1?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Indian sweets store content for automated social media posting"><div class="gallery-content"><h3>Assorted Mithai Boxes</h3><p class="hashtags">#SweetsStore #MithaiShop #FestiveGifting #ShoutlyAI</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Namkeen snack store content for Instagram automation"><div class="gallery-content"><h3>Namkeen Snack Packs</h3><p class="hashtags">#NamkeenStore #SnackBusiness #ContentAutomation #StoreGrowth</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Laddu sweet shop content for social media marketing"><div class="gallery-content"><h3>Laddu Festival Specials</h3><p class="hashtags">#Laddu #IndianSweets #SocialMedia #SweetShopMarketing</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Sweet gift box content for festive store promotion"><div class="gallery-content"><h3>Festival Gift Boxes</h3><p class="hashtags">#GiftBox #FestiveOffers #AutomatedPosting #ShoutlyAI</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Kaju katli premium sweet content for store promotion"><div class="gallery-content"><h3>Premium Sweet Assortments</h3><p class="hashtags">#KajuKatli #PremiumSweets #MithaiContent #DigitalGrowth</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Chocolate sweet and dessert content for store branding"><div class="gallery-content"><h3>Chocolate Sweet Specials</h3><p class="hashtags">#DessertBusiness #SweetLovers #StoreContent #ShoutlyAI</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1612201142855-7873bc1661b4?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Traditional snacks content for namkeen store digital marketing"><div class="gallery-content"><h3>Tea-Time Snack Combos</h3><p class="hashtags">#TeaTimeSnacks #NamkeenLovers #SnackMarketing #Automation</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Sweet dessert content for social media brand growth"><div class="gallery-content"><h3>Fresh Dessert Displays</h3><p class="hashtags">#DessertDisplay #SweetContent #ContentPosting #SocialGrowth</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Corporate sweet hamper content for social media automation"><div class="gallery-content"><h3>Corporate Hampers</h3><p class="hashtags">#CorporateGifting #SweetHampers #FestiveBusiness #CustomerGrowth</p></div></article>
+          <article class="gallery-card"><img src="https://images.unsplash.com/photo-1600326145552-327f74b9c189?auto=format&fit=crop&w=500&q=80" width="500" height="210" loading="lazy" alt="Indian festival sweets content for mithai shop marketing"><div class="gallery-content"><h3>Festival Sweet Campaigns</h3><p class="hashtags">#FestivalSweets #MithaiMarketing #DigitalMarketing #ShoutlyAI</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <span class="section-badge">Simple Growth Process</span>
+        <h2 class="section-title">From festive content planning to consistent customer orders</h2>
+        <p class="section-text">
+          ShoutlyAI simplifies your sweets and namkeen content workflow through a clear automation process designed for cravings, gifting, offers, and customer action.
+        </p>
+
+        <div class="process-grid">
+          <div class="process-card"><h3>Strategy</h3><p>Define your product categories, festive seasons, bulk order audience, store offers, and growth goals.</p></div>
+          <div class="process-card"><h3>Content Creation</h3><p>Create posts around sweets, namkeen, gift boxes, festive offers, reviews, bulk orders, and reels.</p></div>
+          <div class="process-card"><h3>Automation</h3><p>Schedule and publish content consistently without relying on manual daily posting.</p></div>
+          <div class="process-card"><h3>Growth</h3><p>Improve online visibility, customer recall, gifting intent, and store enquiry opportunities.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <span class="section-badge">Client Feedback</span>
+        <h2 class="section-title">What sweet shop owners say about consistent posting</h2>
+        <p class="section-text">
+          A professional social media presence helps sweets and namkeen stores showcase freshness, promote offers, and stay remembered before customers decide where to buy.
+        </p>
+
+        <div class="testimonials-grid">
+          <div class="card"><div class="quote">“</div><p>Our mithai store page became more active when we started posting sweet boxes, festival offers, and fresh batch content consistently.</p><div class="reviewer">Ramesh M. — Sweet Shop Owner</div></div>
+          <div class="card"><div class="quote">“</div><p>Consistent content helped customers remember our namkeen packs and gifting options better. It made our brand look premium online.</p><div class="reviewer">Anita S. — Namkeen Store Manager</div></div>
+          <div class="card"><div class="quote">“</div><p>Automated posting helped us share Diwali boxes, wedding orders, snack combos, and corporate hampers without last-minute pressure.</p><div class="reviewer">Kavya V. — Traditional Food Brand Founder</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <span class="section-badge">SEO FAQs</span>
+        <h2 class="section-title">Frequently asked questions about sweets and namkeen social media automation</h2>
+        <p class="section-text">
+          Get clear answers on how automated content posting can support store branding, product promotion, festive offers, gifting visibility, and customer enquiries.
+        </p>
+
+        <div class="faq-grid">
+          <div class="faq-item active"><button class="faq-question">How can ShoutlyAI help a sweets store grow online? <span>+</span></button><div class="faq-answer">ShoutlyAI helps sweets stores automate social media content posting, promote product items, share offers, improve consistency, and build stronger online visibility.</div></div>
+          <div class="faq-item"><button class="faq-question">What content can a namkeen store post using automation? <span>+</span></button><div class="faq-answer">A namkeen store can post snack reels, fresh batch updates, combo offers, tea-time snack ideas, customer reviews, family packs, and festive campaign content.</div></div>
+          <div class="faq-item"><button class="faq-question">Can ShoutlyAI help promote festive sweet boxes on Instagram? <span>+</span></button><div class="faq-answer">Yes. ShoutlyAI supports automated content workflows that help sweets and namkeen stores maintain a consistent and professional Instagram presence.</div></div>
+          <div class="faq-item"><button class="faq-question">Does automated posting improve sweet shop branding? <span>+</span></button><div class="faq-answer">Yes. Consistent automated posting improves brand recall, builds customer interest, and helps sweet shops look fresh, festive, premium, and professional online.</div></div>
+          <div class="faq-item"><button class="faq-question">Can sweet shops use automation for bulk and corporate orders? <span>+</span></button><div class="faq-answer">Yes. Sweet shops can plan and schedule wedding sweets, corporate hampers, festival gift boxes, snack combos, and seasonal campaigns.</div></div>
+          <div class="faq-item"><button class="faq-question">Do all enquiry buttons redirect to ShoutlyAI? <span>+</span></button><div class="faq-answer">Yes. All main enquiry buttons and CTA links on this landing page redirect to https://shoutlyai.com/"section final-cta" id="start">
+      <div class="container">
+        <span class="section-badge">Ready to Grow?</span>
+        <h2 class="section-title">Make your sweets and namkeen store visible every day</h2>
+        <p class="section-text">
+          Stop posting randomly. Build a consistent, festive, product-focused, and conversion-ready social media presence for your store with ShoutlyAI.
+        </p>
+        <a href="https://shoutlyai.com/" class="btn btn-primary">Start with ShoutlyAI Today</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h3>ShoutlyAI</h3>
+        <p>ShoutlyAI is a social media automated content posting platform helping sweets stores, namkeen shops, mithai brands, snack businesses, and service businesses stay consistent online.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Grow with Automation</h4>
+        <p>Launch a consistent social media system for your sweets and namkeen store.</p>
+        <br />
+        <a href="https://shoutlyai.com/" class="btn btn-primary">Contact ShoutlyAI</a>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      © 2026 ShoutlyAI. All rights reserved. Social media automation for sweets stores, namkeen shops, and traditional food businesses.
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".faq-question").forEach((button) => {
+      button.addEventListener("click", () => {
+        button.parentElement.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+</html>
